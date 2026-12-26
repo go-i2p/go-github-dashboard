@@ -506,7 +506,7 @@ footer {
 	}
 }`
 
-	err := os.WriteFile(filepath.Join(g.outputDir, "style.css"), []byte(css), 0644)
+	err := os.WriteFile(filepath.Join(g.outputDir, "style.css"), []byte(css), 0o644)
 	if err != nil {
 		return fmt.Errorf("error writing CSS file: %w", err)
 	}
@@ -529,7 +529,7 @@ func (g *HTMLGenerator) GenerateHTML(dashboard types.Dashboard) error {
 
 	// Write the file
 	outputPath := filepath.Join(g.outputDir, "index.html")
-	err = os.WriteFile(outputPath, buf.Bytes(), 0644)
+	err = os.WriteFile(outputPath, buf.Bytes(), 0o644)
 	if err != nil {
 		return fmt.Errorf("error writing HTML file: %w", err)
 	}
@@ -605,7 +605,7 @@ func (g *HTMLGenerator) ConvertMarkdownToHTML(markdownPath string) (string, erro
 </html>`, strings.TrimSuffix(baseName, filepath.Ext(baseName)), string(htmlContent))
 
 	// Write the HTML file
-	err = os.WriteFile(htmlPath, []byte(htmlPage), 0644)
+	err = os.WriteFile(htmlPath, []byte(htmlPage), 0o644)
 	if err != nil {
 		return "", fmt.Errorf("error writing HTML file: %w", err)
 	}

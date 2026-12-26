@@ -214,7 +214,7 @@ func runGenerate() error {
 	readme += fmt.Sprintf("- Total recent discussions: %d\n\n", dashboard.TotalDiscussions)
 	readme += "To view the dashboard, open `index.html` in your browser.\n"
 
-	err = os.WriteFile(readmePath, []byte(readme), 0644)
+	err = os.WriteFile(readmePath, []byte(readme), 0o644)
 	if err != nil {
 		log.Printf("Error writing README file: %v", err)
 	}

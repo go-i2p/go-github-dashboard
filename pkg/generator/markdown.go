@@ -108,7 +108,7 @@ func (g *MarkdownGenerator) GenerateRepositoryMarkdown(repo types.Repository) (s
 
 	// Write the file
 	outputPath := filepath.Join(g.outputDir, "repositories", fmt.Sprintf("%s.md", repo.Name))
-	err = os.WriteFile(outputPath, buf.Bytes(), 0644)
+	err = os.WriteFile(outputPath, buf.Bytes(), 0o644)
 	if err != nil {
 		return "", fmt.Errorf("error writing markdown file: %w", err)
 	}

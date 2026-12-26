@@ -55,19 +55,19 @@ func GetConfig() (*types.Config, error) {
 	}
 
 	// Create output directory if it doesn't exist
-	err = os.MkdirAll(config.OutputDir, 0755)
+	err = os.MkdirAll(config.OutputDir, 0o755)
 	if err != nil {
 		return nil, err
 	}
 
 	// Create repositories directory
-	err = os.MkdirAll(filepath.Join(config.OutputDir, "repositories"), 0755)
+	err = os.MkdirAll(filepath.Join(config.OutputDir, "repositories"), 0o755)
 	if err != nil {
 		return nil, err
 	}
 
 	// Create cache directory if it doesn't exist
-	err = os.MkdirAll(config.CacheDir, 0755)
+	err = os.MkdirAll(config.CacheDir, 0o755)
 	if err != nil {
 		return nil, err
 	}
