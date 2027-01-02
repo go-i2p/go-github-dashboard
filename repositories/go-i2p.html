@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>go-i2p</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .markdown-body {
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .markdown-body table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        .markdown-body th, .markdown-body td {
+            padding: 8px 15px;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+        .markdown-body th {
+            background-color: #f6f8fa;
+        }
+        .back-link {
+            display: inline-block;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <a href="../index.html" class="back-link">← Back to Dashboard</a>
+    <div class="markdown-body">
+        <h1>Repository: go-i2p</h1>
+
+<p>Go implementation of the I2P Router protocol. Usable with NTCP2, I2CP, and I2PControl</p>
+
+<h2>Open Pull Requests</h2>
+
+<table>
+<thead>
+<tr>
+<th>Title</th>
+<th>Author</th>
+<th>Updated</th>
+<th>Labels</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/197">perf: send the messages of a client in order</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/196">fix: keep message IDs apart from the nonces of clients</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/195">perf: stop looking up routers all the time when there are enough</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/182">fix: notice dead NTCP2 connections and reconnect soon after an outage</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/166">perf: start with the reseed servers that work</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/194">perf: ask more reseed servers when the first are silent</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/193">fix: end the wait for inbound connections when the router stops</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/192">fix: read the SSU2 intro key under its lock</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/187">fix: don&rsquo;t wait for a connection to answer, ack or flood</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/191">fix: give a netDb reply to a query that was sent</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/190">fix: don&rsquo;t limit I2CP lookups that are answered from memory</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/185">fix: don&rsquo;t let a slow peer hold up relayed traffic</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/186">perf: answer floodfill lookups from our own store only</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/180">perf: let the send worker of an idle SSU2 session sleep</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/179">fix: keep SSU2 sessions open that only send</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/189">fix: replace tunnels of a full pool before they expire</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/188">fix: apply the NTCP2 handshake limit per source address</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/184">fix: hold back a busy peer instead of closing its session</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/183">fix: read sessions the SSU2 transport opens for itself</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/181">perf: don&rsquo;t hold a 64 KB buffer for every SSU2 session</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/178">fix: resend lost messages while an SSU2 session waits for its window</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/177">test: cut dead checks, fix flaky fixtures and parallelize fuzzing</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2027-01-01</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/164">fix: look up the LeaseSet of a silent destination again</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-31</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/172">perf: pick the closest floodfills without copying and sorting the NetDB</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-31</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/171">fix: stop the router while it is still starting</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-31</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/176">fix: load the NetDB when one of its folders is missing</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-31</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/175">perf: start while the NetDB is still loading</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-31</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/174">fix: stop a router that has open connections</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-31</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/173">perf: pick tunnel peers without parsing every RouterInfo again</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-31</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/170">perf: don&rsquo;t wait for the network check before starting</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-31</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/169">perf: count the peers for I2PControl in one pass</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-31</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/168">fix: end SSU2 dials when the transport closes</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-31</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/167">fix: ask the reseed servers when the peer cache is too small</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-31</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/165">fix: stop the NetDB of an I2CP session when it closes</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-31</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/163">fix: try other paths while an acknowledgement is overdue</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-31</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/161">fix: don&rsquo;t let one slow peer hold up the first tunnels</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-30</td>
+<td><em>none</em></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/pull/158">fix: start NTCP2 and SSU2 at the same time</a></td>
+<td><a href="https://github.com/WaxySteelWorm">WaxySteelWorm</a></td>
+<td>2026-12-30</td>
+<td><em>none</em></td>
+</tr>
+</tbody>
+</table>
+
+<h2>Open Issues</h2>
+
+<p><em>No open issues</em></p>
+
+<h2>Recent Discussions</h2>
+
+<p><em>No recent discussions</em></p>
+
+<h2>Recent Workflow Runs</h2>
+
+<table>
+<thead>
+<tr>
+<th>Workflow</th>
+<th>Branch</th>
+<th>Status</th>
+<th>Run #</th>
+<th>Created</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/actions/runs/53289021232">pages build and deployment</a></td>
+<td>gh-pages</td>
+<td>✅ Success</td>
+<td>9785</td>
+<td>2027-01-02 11:10</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/actions/runs/53288951284">Generate and Deploy GitHub Pages</a></td>
+<td>main</td>
+<td>✅ Success</td>
+<td>9802</td>
+<td>2027-01-02 11:09</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/actions/runs/53283328576">Daily Live Network Integration</a></td>
+<td>main</td>
+<td>✅ Success</td>
+<td>187</td>
+<td>2027-01-02 10:15</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/actions/runs/53240109116">pages build and deployment</a></td>
+<td>gh-pages</td>
+<td>✅ Success</td>
+<td>9784</td>
+<td>2027-01-02 03:09</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/actions/runs/53240020281">Generate and Deploy GitHub Pages</a></td>
+<td>main</td>
+<td>✅ Success</td>
+<td>9801</td>
+<td>2027-01-02 03:08</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/actions/runs/53218110872">Go Tests</a></td>
+<td>perf/send-in-order</td>
+<td>❌ Failure</td>
+<td>899</td>
+<td>2027-01-01 23:44</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/actions/runs/53218110586">Auto Assign</a></td>
+<td>perf/send-in-order</td>
+<td></td>
+<td>212</td>
+<td>2027-01-01 23:44</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/actions/runs/53212859261">Go Tests</a></td>
+<td>fix/message-ids-apart-from-nonces</td>
+<td>✅ Success</td>
+<td>898</td>
+<td>2027-01-01 22:58</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/actions/runs/53212859179">Auto Assign</a></td>
+<td>fix/message-ids-apart-from-nonces</td>
+<td></td>
+<td>211</td>
+<td>2027-01-01 22:58</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/go-i2p/go-i2p/actions/runs/53212855585">Go Tests</a></td>
+<td>perf/stop-endless-router-lookups</td>
+<td>✅ Success</td>
+<td>897</td>
+<td>2027-01-01 22:58</td>
+</tr>
+</tbody>
+</table>
+
+<hr />
+
+<p><em>Generated at 2027-01-02 14:55:15</em></p>
+
+    </div>
+</body>
+</html>
